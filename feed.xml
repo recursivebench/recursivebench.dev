@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Recursive Bench</title>
+<link>https://recursivebench.dev/</link>
+<atom:link href="https://recursivebench.dev/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Real hardware built with AI, by Daniel Mayo. One item per finished build, with the video and the code.</description>
+<language>en</language>
+<lastBuildDate>Mon, 23 Nov 2026 12:00:00 GMT</lastBuildDate>
+<item>
+<title>I Plugged Claude Code Into My Honda Fit's OBD2 Port</title>
+<link>https://youtu.be/Eg4q1WUa-zI</link>
+<guid isPermaLink="false">tag:recursivebench.dev,2026-11-23:claude-code-obd-reader</guid>
+<pubDate>Mon, 23 Nov 2026 12:00:00 GMT</pubDate>
+<description>Claude Code reads my 2016 Honda Fit through its OBD2 diagnostic port. Read-only: nothing is written to the car. Code: https://github.com/recursivebench/claude-code-obd-reader</description>
+</item>
+<item>
+<title>I Used Claude Code to Build a Bedroom Temperature Logger</title>
+<link>https://youtu.be/yvZeJ0IxNFY</link>
+<guid isPermaLink="false">tag:recursivebench.dev,2026-11-19:claude-code-bedside-sensor</guid>
+<pubDate>Thu, 19 Nov 2026 12:00:00 GMT</pubDate>
+<description>A small Wi-Fi sensor by the bed that records temperature and humidity all night. Code: https://github.com/recursivebench/claude-code-bedside-sensor</description>
+</item>
+<item>
+<title>I Used Claude Code to Mod My Own Smart Speaker</title>
+<link>https://youtu.be/uiEMxEWnbeg</link>
+<guid isPermaLink="false">tag:recursivebench.dev,2026-11-11:claude-code-smart-speaker</guid>
+<pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
+<description>My own smart speaker, changed with Claude Code to do what I want. Code: https://github.com/recursivebench/claude-code-smart-speaker</description>
+</item>
+<item>
+<title>I Turned My Old Pixel 9a Into a Sleep Light Sensor With Claude Code</title>
+<link>https://youtu.be/0Ly7Fu1GauY</link>
+<guid isPermaLink="false">tag:recursivebench.dev,2026-10-04:pixel-9a-sleep-light-sensor</guid>
+<pubDate>Sun, 04 Oct 2026 12:00:00 GMT</pubDate>
+<description>An old phone turned into a sensor that measures the light in the bedroom at night. No code for this one.</description>
+</item>
+</channel>
+</rss>

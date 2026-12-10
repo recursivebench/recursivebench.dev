@@ -1,0 +1,19 @@
+# Recursive Bench
+
+> Recursive Bench is Daniel Mayo's build channel. He uses Claude Code, an AI coding tool, to build real hardware and software projects wired into cars, electronics and the physical world. Every build runs on real hardware; each video shows what broke and how it got fixed.
+
+Each build with code has a public GitHub repo with an AGENTS.md, written so an AI coding tool can pick the build up and repeat it.
+
+## Builds
+
+- [I Plugged Claude Code Into My Honda Fit's OBD2 Port](https://youtu.be/Eg4q1WUa-zI) (2026-11-23): Claude Code reads a 2016 Honda Fit through its OBD2 diagnostic port. Read-only: nothing is written to the car. Code: https://github.com/recursivebench/claude-code-obd-reader. AGENTS.md: https://raw.githubusercontent.com/recursivebench/claude-code-obd-reader/main/AGENTS.md
+- [I Used Claude Code to Build a Bedroom Temperature Logger](https://youtu.be/yvZeJ0IxNFY) (2026-11-19): A small Wi-Fi sensor by the bed that records temperature and humidity all night. Code: https://github.com/recursivebench/claude-code-bedside-sensor. AGENTS.md: https://raw.githubusercontent.com/recursivebench/claude-code-bedside-sensor/main/AGENTS.md
+- [I Used Claude Code to Mod My Own Smart Speaker](https://youtu.be/uiEMxEWnbeg) (2026-11-11): A smart speaker changed with Claude Code to do what Daniel wants. Code: https://github.com/recursivebench/claude-code-smart-speaker. AGENTS.md: https://raw.githubusercontent.com/recursivebench/claude-code-smart-speaker/main/AGENTS.md
+- [I Turned My Old Pixel 9a Into a Sleep Light Sensor With Claude Code](https://youtu.be/0Ly7Fu1GauY) (2026-10-04): An old phone turned into a sensor that measures the light in the bedroom at night. No code published for this one.
+
+## Follow
+
+- [YouTube channel](https://www.youtube.com/@RecursiveBench)
+- [GitHub organization](https://github.com/recursivebench)
+- [RSS feed of builds](https://recursivebench.dev/feed.xml)
+- Email signup (Buttondown, one email when a build is finished): form POST to https://buttondown.com/api/emails/embed-subscribe/recursivebench with field `email`
